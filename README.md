@@ -38,6 +38,6 @@ I am an Information Technology student and backend developer passionate about bu
 
 ## Connect With Me
 
-- 💼 **Professional Network:** [LinkedIn](https://linkedin.com/in/your-profile) - 📧 **Direct Contact:** [Email Me](mailto:your.email@example.com) <p align="center">
+- 💼 **Professional Network:** [LinkedIn](https://linkedin.com/in/your-profile) - 📧 **Direct Contact:** [Email Me](mailto:stacy.akinyi@strathmore.edu) <p align="center">
   <img src="https://capsule-render.vercel.app/api?type=waving&color=0:2c5364,50:203a43,100:0f0c29&height=100&section=footer" />
 </p>
